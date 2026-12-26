@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ARIA Therapeutic Devices — Disease-Modifying Technology for Parkinson's</title>
-    <meta name="description" content="Experimental therapeutic devices designed to actively slow, halt, or reverse Parkinson's disease progression. 40Hz gamma entrainment, NIR photobiomodulation, and forced-exercise cycling.">
+    <title>ARIA Therapeutic Devices — Experimental Parkinson's Research</title>
+    <meta name="description" content="Experimental open-source devices exploring published Parkinson's research: 40Hz gamma entrainment, NIR photobiomodulation, and forced-exercise cycling.">
 
     <!-- Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
@@ -653,6 +653,20 @@
             .footer-links { flex-wrap: wrap; justify-content: center; }
         }
     </style>
+    <link rel="stylesheet" href="site.css">
+    <link rel="canonical" href="https://dbutler-a11y.github.io/aria-research/therapeutics.html">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <meta name="theme-color" content="#1a365d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ARIA Project">
+    <meta property="og:title" content="ARIA Therapeutic Devices — Experimental Parkinson's Research">
+    <meta property="og:description" content="Experimental open-source devices exploring published Parkinson's research: 40Hz gamma entrainment, NIR photobiomodulation, and forced-exercise cycling.">
+    <meta property="og:url" content="https://dbutler-a11y.github.io/aria-research/therapeutics.html">
+    <meta property="og:image" content="https://dbutler-a11y.github.io/aria-research/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ARIA: open-source AI companions for Parkinson's disease">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
     <!-- Navigation -->
@@ -662,11 +676,10 @@
             <ul class="nav-links">
                 <li><a href="index.html#products">Companions</a></li>
                 <li><a href="therapeutics.html" class="active">Therapeutics</a></li>
-                <li><a href="research-lab.html">Research Lab</a></li>
-                <li><a href="cancer-research.html">Cancer Research</a></li>
-                <li><a href="research-paper.html">Research Paper</a></li>
-                <li><a href="hardware-bom.html">Hardware</a></li>
-                <li><a href="https://github.com/dbutler-a11y/aria-research" target="_blank">GitHub</a></li>
+                <li><a href="research-paper.html">Research</a></li>
+                <li><a href="hardware-bom.html">Build</a></li>
+                <li><a href="support.html">Get Involved</a></li>
+                <li><a href="https://github.com/dbutler-a11y/aria-research">GitHub</a></li>
             </ul>
         </div>
     </nav>
@@ -676,14 +689,18 @@
         <div class="container">
             <span class="hero-badge">Experimental Research</span>
             <h1>ARIA Therapeutic Devices</h1>
-            <p class="hero-subtitle">Disease-Modifying Technology</p>
+            <p class="hero-subtitle">Early-stage, open-source experiments</p>
             <p class="hero-description">
-                Experimental therapeutic devices designed to actively slow, halt, or reverse Parkinson's disease progression. Based on cutting-edge neuroscience research from MIT, Cleveland Clinic, and leading photobiomodulation labs worldwide.
+                Experimental devices exploring ideas from published research at MIT, Cleveland Clinic and photobiomodulation labs. ARIA is not affiliated with these institutions.
             </p>
             <div class="cta-group">
-                <a href="hardware-bom.html" class="btn btn-primary">Start Building</a>
+                <a href="#devices" class="btn btn-primary">See the Devices</a>
                 <a href="research-lab.html" class="btn btn-secondary">Read the Science</a>
-                <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-secondary" target="_blank">View Source Code</a>
+                <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-secondary" target="_blank">View on GitHub</a>
+            </div>
+            <div class="notice" style="margin-top: 2.5rem;">
+                <strong>Not a treatment.</strong> None of these devices has been clinically tested or shown to slow, stop or reverse Parkinson's disease.
+                Flickering 40Hz light can trigger seizures in people with photosensitive epilepsy. Speak to your neurologist first.
             </div>
         </div>
     </section>
@@ -694,19 +711,19 @@
             <div class="stats-grid">
                 <div class="stat-item">
                     <div class="stat-number">40Hz</div>
-                    <div class="stat-label">Gamma frequency that clears toxic proteins</div>
+                    <div class="stat-label">Stimulation frequency explored by Pulse</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">35%</div>
-                    <div class="stat-label">Motor improvement from forced cycling</div>
+                    <div class="stat-number">80-90</div>
+                    <div class="stat-label">Pedaling RPM targeted by Cycle</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">50-70%</div>
-                    <div class="stat-label">ATP boost from NIR photobiomodulation</div>
+                    <div class="stat-number">810nm</div>
+                    <div class="stat-label">Near-infrared wavelength explored by Glow</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">~$399</div>
-                    <div class="stat-label">Total build cost for all 3 devices</div>
+                    <div class="stat-number">~$187</div>
+                    <div class="stat-label">Estimated parts cost for all 3 devices</div>
                 </div>
             </div>
         </div>
@@ -717,7 +734,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>Therapeutic Device Specifications</h2>
-                <p>Three devices, three disease mechanisms. Each targets a distinct pathway of Parkinson's pathology with published scientific evidence.</p>
+                <p>Three devices, each exploring a different idea from published Parkinson's research.</p>
             </div>
             <div class="products-grid">
                 <!-- ARIA Pulse -->
@@ -728,7 +745,7 @@
                     </div>
                     <span class="product-type">40Hz Multi-Modal Gamma Entrainment</span>
                     <p class="product-description">
-                        Synchronized light, sound, and vibration at 40Hz to transform microglia into phagocytic cleaners that consume toxic alpha-synuclein protein aggregates.
+                        Synchronized light, sound, and vibration at 40Hz to explore whether gamma-frequency stimulation affects how the brain clears unwanted proteins, a question still under study.
                     </p>
                     <ul class="product-features">
                         <li>Phase-locked 40Hz LED flicker (DMA-timed, &lt;10&mu;s jitter)</li>
@@ -750,7 +767,7 @@
                     </div>
                     <span class="product-type">NIR Photobiomodulation Helmet</span>
                     <p class="product-description">
-                        810nm near-infrared light rescues dying mitochondria in dopaminergic neurons by restoring cytochrome c oxidase activity, boosting cellular ATP production by 50-70%.
+                        Explores whether 810nm near-infrared light can support energy production in cells, an idea studied mostly in laboratory and animal work.
                     </p>
                     <ul class="product-features">
                         <li>24x 1W 810nm near-infrared LEDs</li>
@@ -773,7 +790,7 @@
                     </div>
                     <span class="product-type">Smart Forced-Exercise Controller</span>
                     <p class="product-description">
-                        Monitors and guides pedaling cadence at 80-90 RPM &mdash; above voluntary pace &mdash; producing 35% motor improvement comparable to levodopa medication.
+                        Monitors and guides pedaling cadence at 80-90 RPM &mdash; above voluntary pace &mdash; an approach studied in published forced-exercise trials. It is not a substitute for medication.
                     </p>
                     <ul class="product-features">
                         <li>Hall effect sensor cadence monitoring</li>
@@ -795,7 +812,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>How They Work Together</h2>
-                <p>Each device targets a distinct mechanism of Parkinson's disease. Together, they mount a multi-front assault on neurodegeneration.</p>
+                <p>Each device looks at a different proposed mechanism. The combination has not been tested.</p>
             </div>
             <div class="synergy-grid">
                 <div class="synergy-card">
@@ -803,28 +820,28 @@
                         <span>~</span>
                     </div>
                     <h3>ARIA Pulse</h3>
-                    <p>Clears toxic alpha-synuclein protein aggregates. Reduces neuroinflammation by converting microglia from pro-inflammatory to phagocytic state. Enhances cerebrospinal fluid clearance via glymphatic system activation.</p>
+                    <p>Research question: can 40Hz stimulation influence protein clearance and inflammation in the brain?</p>
                 </div>
                 <div class="synergy-card">
                     <div class="synergy-icon glow">
                         <span>*</span>
                     </div>
                     <h3>ARIA Glow</h3>
-                    <p>Rescues dying mitochondria in dopaminergic neurons. Boosts neurotrophic factors (BDNF, GDNF) that protect remaining neurons. Reduces oxidative stress and restores cellular energy production.</p>
+                    <p>Research question: can near-infrared light support mitochondria and cellular energy production?</p>
                 </div>
                 <div class="synergy-card">
                     <div class="synergy-icon cycle">
                         <span>&infin;</span>
                     </div>
                     <h3>ARIA Cycle</h3>
-                    <p>Upregulates BDNF and GDNF through forced aerobic exercise. Improves mitochondrial biogenesis and function. Induces autophagy to clear damaged cellular components. Enhances dopamine signaling efficiency.</p>
+                    <p>Research question: does guided, faster-than-usual pedaling help movement symptoms?</p>
                 </div>
             </div>
             <div class="synergy-connector">
                 <div class="synergy-connector-line"></div>
             </div>
             <p style="text-align: center; font-size: 0.95rem; color: var(--color-text-secondary); max-width: 700px; margin: 0 auto;">
-                <strong style="color: var(--color-primary);">Combined approach:</strong> Protein clearance (Pulse) + mitochondrial rescue (Glow) + systemic neuroprotection (Cycle) addresses three of the four major pathological hallmarks of Parkinson's disease simultaneously.
+                <strong style="color: var(--color-primary);">What comes next:</strong> each device needs safety testing and clinical oversight before anyone can say whether it helps.
             </p>
         </div>
     </section>
@@ -848,7 +865,7 @@
                 </div>
                 <div class="command-visual">
                     <div class="comment">// ARIA Therapy Command Center</div>
-                    <div class="comment">// Raspberry Pi 4 | Local Dashboard</div>
+                    <div class="comment">// Example screen with sample data, not patient results</div>
                     <br>
                     <div><span class="prompt">ARIA&gt;</span> <span class="device">status --all</span></div>
                     <br>
@@ -857,15 +874,8 @@
                     <div><span class="device">Cycle</span> <span class="value">READY</span> &nbsp;Target: 80 RPM</div>
                     <br>
                     <div><span class="prompt">ARIA&gt;</span> <span class="device">tremor --compare</span></div>
-                    <div>Pre-session: &nbsp;<span class="value">4.2 Hz</span> | 12.3 mm/s</div>
-                    <div>Post-session: <span class="value">3.1 Hz</span> | &nbsp;8.7 mm/s</div>
-                    <div>Improvement: &nbsp;<span class="value">29.3%</span></div>
-                    <br>
-                    <div><span class="prompt">ARIA&gt;</span> <span class="device">trends --weeks 4</span></div>
-                    <div>Week 1: baseline &nbsp;&nbsp;&nbsp;<span class="value">||||</span></div>
-                    <div>Week 2: -12% tremor <span class="value">|||</span></div>
-                    <div>Week 3: -21% tremor <span class="value">||</span></div>
-                    <div>Week 4: -29% tremor <span class="value">|</span></div>
+                    <div>Pre-session: &nbsp;<span class="value">--</span></div>
+                    <div>Post-session: <span class="value">--</span></div>
                 </div>
             </div>
         </div>
@@ -876,7 +886,7 @@
         <div class="container">
             <div class="section-header">
                 <h2>4-Layer Safety Architecture</h2>
-                <p>Medical-grade safety design with redundant protection at every level. No single point of failure can harm the user.</p>
+                <p>The planned safety design uses several independent layers. It has not been independently certified.</p>
             </div>
             <div class="safety-grid">
                 <div class="safety-card">
@@ -918,11 +928,11 @@
     <section class="cta-section">
         <div class="container">
             <h2>Build the Future of Therapy</h2>
-            <p>Open-source hardware and software. Published science. Everything you need to start building disease-modifying therapeutic devices.</p>
+            <p>Open-source hardware and software. Published science. Help us test these ideas carefully and in the open.</p>
             <div class="cta-group">
-                <a href="hardware-bom.html" class="btn btn-primary">Start Building</a>
+                <a href="#devices" class="btn btn-primary">See the Devices</a>
                 <a href="research-lab.html" class="btn btn-secondary">Read the Science</a>
-                <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-secondary" target="_blank">View Source Code</a>
+                <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-secondary" target="_blank">View on GitHub</a>
             </div>
         </div>
     </section>
@@ -943,7 +953,7 @@
                     <a href="https://github.com/dbutler-a11y/aria-research">GitHub</a>
                 </div>
                 <div class="footer-copy">
-                    MIT License &copy; 2025 ARIA Project &mdash; "Made with care by humans and AI, for humans."
+                    MIT License &copy; 2025&ndash;2026 ARIA Project &mdash; "Made with care by humans and AI, for humans."
                 </div>
             </div>
         </div>

@@ -60,10 +60,11 @@ Parkinson's disease disrupts the basal ganglia—the brain's "automatic pilot" f
 
 **ARIA provides a neural bypass.** External visual cues (laser lines) and auditory cues (rhythmic metronome) activate alternative neural pathways through the premotor and parietal cortex, circumventing the damaged basal ganglia.
 
-Clinical evidence shows:
-- **68% reduction** in freezing episodes with rhythmic cueing
-- **55% improvement** in walking distance with soft robotic assistance
-- **Significant reduction** in caregiver burden through AI companionship
+Published research:
+- Rhythmic auditory cueing had a positive effect on gait speed and stride length across 50 studies ([Ghai et al., 2018](https://doi.org/10.1038/s41598-017-16232-5))
+- A soft robotic garment increased walking distance by 55% in a six-month study of **one person** ([Kim et al., 2024](https://doi.org/10.1038/s41591-023-02731-8)). This is a different device from ARIA.
+
+> **Not a medical device.** ARIA designs are concepts in development. They are not FDA-cleared and have not been clinically tested.
 
 > *"The external cue essentially substitutes for the missing internal timing signal, allowing the motor cortex to execute the movement pattern directly."*
 
@@ -75,10 +76,10 @@ Clinical evidence shows:
 
 | Product | Description | Est. Cost | Primary Function |
 |---------|-------------|-----------|------------------|
-| **ARIA Bloom** | Flower-shaped tabletop companion | ~$280 | Medication reminders, conversation, speech coaching |
-| **ARIA Guide** | Walker-integrated assistant | ~$380 | Laser gait cueing, freezing of gait intervention |
-| **ARIA Frame** | Digital portrait companion | ~$220 | Video calls, cognitive games, photo memories |
-| **ARIA Rover** | Mobile companion robot | ~$430 | Room-to-room following, object retrieval |
+| **ARIA Bloom** | Flower-shaped tabletop companion | ~$260 | Medication reminders, conversation, speech coaching |
+| **ARIA Guide** | Walker-integrated assistant | ~$335 | Laser gait cueing, freezing of gait intervention |
+| **ARIA Frame** | Digital portrait companion | ~$230 | Video calls, cognitive games, photo memories |
+| **ARIA Rover** | Mobile companion robot | ~$360 | Room-to-room following, object retrieval |
 
 All variants share a common **AI backbone**:
 - **Speech**: Whisper.cpp + VOSK (offline, dysarthria-optimized)
@@ -92,17 +93,17 @@ All variants share a common **AI backbone**:
 
 ## Concept Videos
 
-These concept visualizations demonstrate ARIA's intervention patterns:
+These AI-generated concept videos illustrate ARIA's intervention patterns:
 
 ### ARIA Guide — Freezing of Gait Intervention
 
-https://github.com/user-attachments/assets/aria-guide-video.mp4
+[Watch the video](https://dbutler-a11y.github.io/aria-research/aria-guide-video.mp4)
 
 Walker-integrated system detects freezing episode and deploys laser line cueing with rhythmic audio to restore gait initiation.
 
 ### ARIA Bloom — Medication Reminder & Companionship
 
-https://github.com/user-attachments/assets/aria-bloom-video.mp4
+[Watch the video](https://dbutler-a11y.github.io/aria-research/aria-bloom-video.mp4)
 
 Tabletop companion provides gentle medication reminders, tracks speech patterns, and maintains connection to family.
 
@@ -151,17 +152,8 @@ Tabletop companion provides gentle medication reminders, tracks speech patterns,
 - 3D printer access (or order prints)
 - Basic soldering tools
 
-### Installation
-```bash
-# 1. Flash the ARIA image to your SD card
-# Download from releases page
-
-# 2. Boot your Pi and run initial setup
-aria-setup
-
-# 3. Configure your companion
-aria-config --name "ARIA" --user "Margaret" --reminders on
-```
+### Software
+The Raspberry Pi image and setup tools are **not released yet**. See the [roadmap](#roadmap).
 
 ---
 
@@ -175,20 +167,10 @@ aria-research/
 ├── aria-designs.png        # 6 concept design sketches
 ├── aria-guide-video.mp4    # Veo 3 concept: FoG intervention
 ├── aria-bloom-video.mp4    # Veo 3 concept: Medication reminder
+├── aria-parts-list.csv    # Parts list for all four companions
+├── site.css               # Shared styles
+├── img/                   # Sketches, posters, link preview
 └── README.md               # This file
-```
-
-Additional resources in the main project:
-```
-ARIA-Project/
-├── prompts/
-│   ├── nano-banana-6-designs.txt      # Image generation prompt
-│   ├── veo3-aria-guide-walker.txt     # Video prompt: Guide
-│   ├── veo3-aria-bloom-companion.txt  # Video prompt: Bloom
-│   ├── veo3-aria-frame-portrait.txt   # Video prompt: Frame
-│   └── veo3-aria-rover-mobile.txt     # Video prompt: Rover
-└── hardware/
-    └── bill-of-materials.csv          # Raw BOM data
 ```
 
 ---

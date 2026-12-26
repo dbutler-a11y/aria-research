@@ -1,0 +1,56 @@
+Device,Section,Component,Specification,Qty,Est. price,Source
+ARIA Bloom,Compute & Processing,Raspberry Pi 5 8GB,"BCM2712 quad-core, 8GB LPDDR4X",1,$80,raspberrypi.com
+ARIA Bloom,Compute & Processing,MicroSD Card 64GB,"Class 10, A2 rating recommended",1,$12,Amazon
+ARIA Bloom,Compute & Processing,USB-C Power Supply 27W,5V/5A USB-C PD,1,$12,raspberrypi.com
+ARIA Bloom,Compute & Processing,Active Cooler,Official Pi 5 active cooler,1,$5,raspberrypi.com
+ARIA Bloom,Audio System,ReSpeaker 4-Mic Array,"4 microphones, I2C/USB interface",1,$35,Seeed Studio
+ARIA Bloom,Audio System,3W Amplified Speaker,"PAM8302 amplifier, 4ohm speaker",1,$8,Adafruit
+ARIA Bloom,Visual Output & Sensing,"3.5"" IPS LCD Display","320x480, SPI interface",1,$25,Waveshare
+ARIA Bloom,Visual Output & Sensing,WS2812B LED Ring (24),"Addressable RGB, 5V",1,$10,Adafruit
+ARIA Bloom,Visual Output & Sensing,Pi Camera Module 3,"12MP autofocus, wide angle",1,$25,raspberrypi.com
+ARIA Bloom,Visual Output & Sensing,MPU6050 IMU,"Accelerometer + gyroscope, I2C",1,$8,Amazon
+ARIA Bloom,Enclosure & Miscellaneous,3D Printed Enclosure,"PLA filament, ~200g",1,$25,Self/Service
+ARIA Bloom,Enclosure & Miscellaneous,Jumper Wire Kit,Various lengths,1,$8,Amazon
+ARIA Bloom,Enclosure & Miscellaneous,Standoffs & Screws,Nylon standoff kit,1,$8,Amazon
+ARIA Bloom,Enclosure & Miscellaneous,USB-C PD Battery (Optional),"20000mAh, 45W PD output",1,$40,Amazon
+ARIA Guide,Core Components (Same as Bloom),Raspberry Pi 5 8GB,Main compute unit,1,$80,raspberrypi.com
+ARIA Guide,Core Components (Same as Bloom),MicroSD Card 64GB,"Class 10, A2",1,$12,Amazon
+ARIA Guide,Core Components (Same as Bloom),USB-C Power Supply 27W,5V/5A,1,$12,raspberrypi.com
+ARIA Guide,Core Components (Same as Bloom),Active Cooler,Heatsink + fan,1,$5,raspberrypi.com
+ARIA Guide,Core Components (Same as Bloom),ReSpeaker 4-Mic Array,Far-field microphone,1,$35,Seeed Studio
+ARIA Guide,Core Components (Same as Bloom),3W Amplified Speaker,Audio + metronome output,1,$8,Adafruit
+ARIA Guide,FoG Intervention System,Green Laser Line Module,"520nm, 5mW, Class 3R, line lens",1,$15,Amazon
+ARIA Guide,FoG Intervention System,SG90 Servo Motor,"180° rotation, 5V",1,$5,Amazon
+ARIA Guide,FoG Intervention System,Pi Camera Module 3,"12MP, downward facing",1,$25,raspberrypi.com
+ARIA Guide,FoG Intervention System,"3.5"" IPS LCD Display","320x480, SPI",1,$25,Waveshare
+ARIA Guide,Walker Mount & Enclosure,Aluminum Mounting Bracket,Universal clamp mount,1,$15,Amazon
+ARIA Guide,Walker Mount & Enclosure,3D Printed Enclosure,"PETG recommended, ~250g",1,$30,Self/Service
+ARIA Guide,Walker Mount & Enclosure,USB-C PD Battery Pack,"20000mAh, 45W output",1,$40,Amazon
+ARIA Guide,Walker Mount & Enclosure,MPU6050 IMU,Accelerometer + gyroscope,1,$8,Amazon
+ARIA Guide,Walker Mount & Enclosure,Wiring & Hardware,Assorted kit,1,$18,Amazon
+ARIA Frame,Complete Bill of Materials,Raspberry Pi 5 8GB,Main compute unit,1,$80,raspberrypi.com
+ARIA Frame,Complete Bill of Materials,MicroSD Card 64GB,"Class 10, A2",1,$12,Amazon
+ARIA Frame,Complete Bill of Materials,USB-C Power Supply 27W,5V/5A,1,$12,raspberrypi.com
+ARIA Frame,Complete Bill of Materials,Active Cooler,Heatsink + fan,1,$5,raspberrypi.com
+ARIA Frame,Complete Bill of Materials,"10.1"" HDMI Display","1024x600 IPS, capacitive touch",1,$55,Waveshare
+ARIA Frame,Complete Bill of Materials,ReSpeaker 4-Mic Array,Far-field microphone,1,$35,Seeed Studio
+ARIA Frame,Complete Bill of Materials,3W Amplified Speaker,Audio output,1,$8,Adafruit
+ARIA Frame,Complete Bill of Materials,Picture Frame Enclosure,"Shadow box style, 2"" depth",1,$15,Amazon
+ARIA Frame,Complete Bill of Materials,Wiring & Hardware,"Jumpers, screws",1,$10,Amazon
+ARIA Rover,Core Electronics,Raspberry Pi 5 8GB,Main compute unit,1,$80,raspberrypi.com
+ARIA Rover,Core Electronics,MicroSD Card 64GB,"Class 10, A2",1,$12,Amazon
+ARIA Rover,Core Electronics,ReSpeaker 4-Mic Array,Far-field microphone,1,$35,Seeed Studio
+ARIA Rover,Core Electronics,3W Amplified Speaker,Audio output,1,$8,Adafruit
+ARIA Rover,Core Electronics,Pi Camera Module 3,Navigation + person detection,1,$25,raspberrypi.com
+ARIA Rover,Core Electronics,WS2812B LED Ring (16),Expressive eyes,2,$12,Adafruit
+ARIA Rover,Mobility Platform,Mecanum Wheel Chassis Kit,"4WD, 60mm wheels, aluminum frame",1,$45,Amazon
+ARIA Rover,Mobility Platform,L298N Motor Driver,"Dual H-bridge, 2A per channel",2,$10,Amazon
+ARIA Rover,Mobility Platform,HC-SR04 Ultrasonic Sensor,2-400cm range,3,$6,Amazon
+ARIA Rover,Mobility Platform,MPU6050 IMU,Fall detection + orientation,1,$8,Amazon
+ARIA Rover,Power System,18650 Battery Holder (3S),"3-cell series, 11.1V nominal",1,$8,Amazon
+ARIA Rover,Power System,18650 Li-ion Cells,"3000mAh+, protected",3,$24,Amazon
+ARIA Rover,Power System,DC-DC Buck Converter,"12V to 5V, 5A",1,$8,Amazon
+ARIA Rover,Power System,BMS Board (3S),Overcharge/discharge protection,1,$5,Amazon
+ARIA Rover,Enclosure & Accessories,3D Printed Body Shell,"PLA/PETG, ~400g",1,$40,Self/Service
+ARIA Rover,Enclosure & Accessories,Servo Gripper (Optional),Magnetic gripper arm,1,$15,Amazon
+ARIA Rover,Enclosure & Accessories,Wiring & Hardware,Comprehensive kit,1,$20,Amazon

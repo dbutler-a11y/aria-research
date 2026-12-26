@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ARIA — Open-Source AI Companions for Parkinson's Disease</title>
-    <meta name="description" content="Open-source AI companions restoring independence for individuals with Parkinson's disease. Research-backed assistive robotics buildable for under $500.">
+    <meta name="description" content="Open-source AI companions designed to support people living with Parkinson's disease. Concept designs, parts lists and research, all free to build on.">
 
     <!-- Favicon -->
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
@@ -350,6 +350,13 @@
             margin: 0;
         }
 
+        .video-info h3, .link-card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; color: var(--color-primary); }
+        .paths-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .paths-grid .link-card { text-align: left; }
+        .link-card p, .video-info p, .product-features { font-size: 0.95rem !important; color: var(--color-text-secondary) !important; }
+        .sketch { width: 100%; height: 230px; object-fit: contain; display: block; margin-bottom: 1rem; }
+        @media (max-width: 900px) { .paths-grid { grid-template-columns: 1fr; } }
+
         /* Quick Links Section */
         .quick-links {
             padding: 4rem 0;
@@ -492,6 +499,20 @@
             .footer-links { flex-wrap: wrap; justify-content: center; }
         }
     </style>
+    <link rel="stylesheet" href="site.css">
+    <link rel="canonical" href="https://dbutler-a11y.github.io/aria-research/">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <meta name="theme-color" content="#1a365d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ARIA Project">
+    <meta property="og:title" content="ARIA — Open-Source AI Companions for Parkinson's Disease">
+    <meta property="og:description" content="Open-source AI companions designed to support people living with Parkinson's disease. Concept designs, parts lists and research, all free to build on.">
+    <meta property="og:url" content="https://dbutler-a11y.github.io/aria-research/">
+    <meta property="og:image" content="https://dbutler-a11y.github.io/aria-research/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ARIA: open-source AI companions for Parkinson's disease">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
     <!-- Clean Navigation -->
@@ -499,15 +520,12 @@
         <div class="container">
             <a href="#" class="logo">ARIA</a>
             <ul class="nav-links">
-                <li><a href="#products">Companions</a></li>
+                <li><a href="index.html#products">Companions</a></li>
                 <li><a href="therapeutics.html">Therapeutics</a></li>
-                <li><a href="aria-heal.html">ARIA Heal</a></li>
-                <li><a href="research-lab.html">Research Lab</a></li>
-                <li><a href="cancer-research.html">Cancer Research</a></li>
-                <li><a href="research-paper.html">Paper</a></li>
-                <li><a href="hardware-bom.html">Hardware</a></li>
-                <li><a href="research-data.html">Investors</a></li>
-                <li><a href="https://github.com/dbutler-a11y/aria-research" target="_blank">GitHub</a></li>
+                <li><a href="research-paper.html">Research</a></li>
+                <li><a href="hardware-bom.html">Build</a></li>
+                <li><a href="support.html">Get Involved</a></li>
+                <li><a href="https://github.com/dbutler-a11y/aria-research">GitHub</a></li>
             </ul>
         </div>
     </nav>
@@ -519,13 +537,17 @@
             <h1>ARIA</h1>
             <p class="hero-subtitle">Adaptive Robotic Intelligence for Aging</p>
             <p class="hero-description">
-                Open-source AI companions for individuals with Parkinson's disease.
-                Research-backed. Buildable for under $500. Because dignity shouldn't have a price barrier.
+                Open-source AI companions designed for people living with Parkinson's disease,
+                with parts lists under $500. Because dignity shouldn't have a price barrier.
             </p>
             <div class="cta-group">
-                <a href="hardware-bom.html" class="btn btn-primary">Start Building</a>
-                <a href="research-paper.html" class="btn btn-secondary">Read the Science</a>
-                <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-secondary">GitHub</a>
+                <a href="#videos" class="btn btn-primary">See the Concepts</a>
+                <a href="hardware-bom.html" class="btn btn-secondary">View the Parts Lists</a>
+            </div>
+            <div class="notice" style="margin-top: 2.5rem;">
+                <strong>Research project, not a medical device.</strong>
+                ARIA designs are concepts in development. They are not FDA-cleared, have not been clinically tested,
+                and do not replace care from your doctor.
             </div>
         </div>
     </section>
@@ -539,32 +561,61 @@
                     <div class="stat-label">People with Parkinson's worldwide</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">2M+</div>
-                    <div class="stat-label">Rotator cuff injuries per year (US)</div>
+                    <div class="stat-number">$3K&ndash;$70K</div>
+                    <div class="stat-label">Price range of commercial assistive robots</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">5</div>
-                    <div class="stat-label">Integrated diagnostic &amp; therapeutic subsystems</div>
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Companion designs with full parts lists</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">&lt;$560</div>
-                    <div class="stat-label">Cost to build any ARIA device</div>
+                    <div class="stat-number">&lt;$500</div>
+                    <div class="stat-label">Estimated parts cost per companion</div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Designs -->
-    <section id="designs" class="designs">
+    <!-- Paths -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="section-header"><h2>Where would you like to start?</h2></div>
+            <div class="paths-grid">
+                <a href="#videos" class="link-card"><h3>I care for someone</h3><p>See what each companion is designed to do, in short concept videos.</p></a>
+                <a href="hardware-bom.html" class="link-card"><h3>I want to build</h3><p>Parts, prices and difficulty for all four companion designs.</p></a>
+                <a href="research-paper.html" class="link-card"><h3>I do research</h3><p>Read the paper and its references, then help us test the ideas.</p></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Videos -->
+    <section id="videos" class="videos">
         <div class="container">
             <div class="section-header">
-                <h2>The ARIA Product Family</h2>
-                <p>Six form factors designed for different needs—all sharing a common AI backbone and open-source design.</p>
+                <h2>How ARIA is designed to help</h2>
+                <p>These are AI-generated concept videos. They show the idea, not a working device or a real patient.</p>
             </div>
-            <img src="aria-designs.png" alt="ARIA Product Family" class="designs-image">
-            <p class="designs-caption">
-                <strong>From left:</strong> Bloom (tabletop), Guide (walker), Orb (ambient), Rover (mobile), Frame (portrait), Wrist+Base (wearable)
-            </p>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <video controls playsinline preload="none" poster="img/poster-guide.jpg" aria-label="ARIA Guide: when walking freezes">
+                        <source src="aria-guide-video.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>ARIA Guide: when walking freezes</h3>
+                        <p>A laser line on the floor and a steady beat give a cue to take the next step.</p>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <video controls playsinline preload="none" poster="img/poster-bloom.jpg" aria-label="ARIA Bloom: a gentle medication reminder">
+                        <source src="aria-bloom-video.mp4" type="video/mp4">
+                    </video>
+                    <div class="video-info">
+                        <h3>ARIA Bloom: a gentle medication reminder</h3>
+                        <p>A tabletop companion that glows when it is time for a dose.</p>
+                    </div>
+                </div>
+                <!-- FRAME_ROVER_VIDEOS -->
+            </div>
         </div>
     </section>
 
@@ -572,14 +623,33 @@
     <section id="products" class="products">
         <div class="container">
             <div class="section-header">
-                <h2>Product Specifications</h2>
-                <p>Each variant addresses specific needs. All can be built with common tools and components.</p>
+                <h2>The companion designs</h2>
+                <p>Four designs that share the same AI software plan. Prices are estimated parts costs.</p>
             </div>
             <div class="products-grid">
                 <div class="product-card">
+                    <img class="sketch" loading="lazy" src="img/sketch-guide.webp" alt="Concept sketch of ARIA Guide: walker with a camera, small screen and laser line">
+                    <span class="status">Concept design</span>
+                    <div class="product-header">
+                        <h3>ARIA Guide</h3>
+                        <span class="product-price">~$335</span>
+                    </div>
+                    <p class="product-description">
+                        Walker-integrated mobility assistant. Provides laser gait cueing and rhythmic audio designed to help with freezing episodes.
+                    </p>
+                    <ul class="product-features">
+                        <li>Laser line gait cueing</li>
+                        <li>Metronome rhythmic audio</li>
+                        <li>Freezing of gait detection</li>
+                        <li>Fall detection & alerts</li>
+                    </ul>
+                </div>
+                <div class="product-card">
+                    <img class="sketch" loading="lazy" src="img/sketch-bloom.webp" alt="Concept sketch of ARIA Bloom: flower-shaped tabletop device with a ring of petal lights">
+                    <span class="status">Concept design</span>
                     <div class="product-header">
                         <h3>ARIA Bloom</h3>
-                        <span class="product-price">~$280</span>
+                        <span class="product-price">~$260</span>
                     </div>
                     <p class="product-description">
                         Flower-shaped tabletop companion. Ideal for conversation, medication reminders, and daily companionship.
@@ -592,24 +662,11 @@
                     </ul>
                 </div>
                 <div class="product-card">
-                    <div class="product-header">
-                        <h3>ARIA Guide</h3>
-                        <span class="product-price">~$380</span>
-                    </div>
-                    <p class="product-description">
-                        Walker-integrated mobility assistant. Provides laser gait cueing and rhythmic audio to break freezing episodes.
-                    </p>
-                    <ul class="product-features">
-                        <li>Laser line gait cueing</li>
-                        <li>Metronome rhythmic audio</li>
-                        <li>Freezing of gait detection</li>
-                        <li>Fall detection & alerts</li>
-                    </ul>
-                </div>
-                <div class="product-card">
+                    <img class="sketch" loading="lazy" src="img/sketch-frame.webp" alt="Concept sketch of ARIA Frame: 10-inch portrait display with an animated face and family photos">
+                    <span class="status">Concept design</span>
                     <div class="product-header">
                         <h3>ARIA Frame</h3>
-                        <span class="product-price">~$220</span>
+                        <span class="product-price">~$230</span>
                     </div>
                     <p class="product-description">
                         Digital portrait companion. Shows family photos when idle, animated avatar during conversation.
@@ -622,12 +679,14 @@
                     </ul>
                 </div>
                 <div class="product-card">
+                    <img class="sketch" loading="lazy" src="img/sketch-rover.webp" alt="Concept sketch of ARIA Rover: small wheeled robot with friendly LED eyes and a gripper arm">
+                    <span class="status">Concept design</span>
                     <div class="product-header">
                         <h3>ARIA Rover</h3>
-                        <span class="product-price">~$430</span>
+                        <span class="product-price">~$360</span>
                     </div>
                     <p class="product-description">
-                        Mobile companion robot. Follows users room-to-room, can fetch small objects with magnetic gripper.
+                        Mobile companion robot. Designed to follow users room-to-room and fetch small objects with magnetic gripper.
                     </p>
                     <ul class="product-features">
                         <li>Autonomous navigation</li>
@@ -637,6 +696,7 @@
                     </ul>
                 </div>
             </div>
+            <p class="designs-caption">Also sketched: <strong>Orb</strong>, an ambient light companion, and <strong>Wrist+Base</strong>, a wearable tremor monitor.</p>
         </div>
     </section>
 
@@ -646,61 +706,65 @@
             <div class="section-header">
                 <span class="hero-badge" style="background: #92400e;">Experimental Research</span>
                 <h2 style="color: #92400e;">Therapeutic Devices</h2>
-                <p>Disease-modifying technology designed to actively slow, halt, or reverse Parkinson's progression. Based on cutting-edge neuroscience research.</p>
+                <p>Early-stage devices exploring ideas from published neuroscience. None has been shown to treat, slow or reverse Parkinson's disease. Talk to your doctor first, especially if you have epilepsy or are sensitive to flashing light.</p>
             </div>
             <div class="products-grid" style="grid-template-columns: repeat(2, 1fr);">
                 <div class="product-card" style="border-left: 4px solid #d97706;">
+                    <span class="status dev">Experimental</span>
                     <div class="product-header">
                         <h3 style="color: #92400e;">ARIA Pulse</h3>
                         <span class="product-price">~$78</span>
                     </div>
                     <p class="product-description">
-                        40Hz gamma entrainment system. Synchronized light, sound, and vibration that transforms microglia into cleaners of toxic alpha-synuclein.
+                        40Hz gamma entrainment system. Synchronized light, sound and vibration, exploring whether 40Hz stimulation could support brain health.
                     </p>
                     <ul class="product-features">
                         <li>Phase-locked 40Hz LED flicker</li>
                         <li>40Hz amplitude-modulated audio</li>
                         <li>40Hz vibrotactile stimulation</li>
-                        <li>MIT GENUS research-backed</li>
+                        <li>Inspired by MIT GENUS research</li>
                     </ul>
                 </div>
                 <div class="product-card" style="border-left: 4px solid #d97706;">
+                    <span class="status dev">Experimental</span>
                     <div class="product-header">
                         <h3 style="color: #92400e;">ARIA Glow</h3>
                         <span class="product-price">~$105</span>
                     </div>
                     <p class="product-description">
-                        NIR photobiomodulation helmet. 810nm infrared light rescues dying mitochondria, boosting cellular ATP production by 50-70%.
+                        NIR photobiomodulation helmet. Exploring whether 810nm near-infrared light can support cell energy production.
                     </p>
                     <ul class="product-features">
                         <li>24x 1W 810nm NIR LEDs</li>
                         <li>Thermal safety monitoring</li>
                         <li>Optional 40Hz pulsing</li>
-                        <li>10-50 mW/cm&sup2; calibrated</li>
+                        <li>Target output 10-50 mW/cm&sup2;</li>
                     </ul>
                 </div>
                 <div class="product-card" style="border-left: 4px solid #d97706;">
+                    <span class="status dev">Experimental</span>
                     <div class="product-header">
                         <h3 style="color: #92400e;">ARIA Cycle</h3>
                         <span class="product-price">~$4</span>
                     </div>
                     <p class="product-description">
-                        Smart forced-exercise controller. Guides pedaling at 80-90 RPM for 35% motor improvement matching levodopa.
+                        Smart forced-exercise controller. Guides pedaling at 80-90 RPM, based on published forced-exercise studies.
                     </p>
                     <ul class="product-features">
                         <li>Hall effect cadence sensor</li>
                         <li>Audio metronome cueing</li>
-                        <li>Cleveland Clinic protocol</li>
+                        <li>Based on published Cleveland Clinic work</li>
                         <li>Session logging & trends</li>
                     </ul>
                 </div>
                 <div class="product-card" style="border-left: 4px solid #0d9488;">
+                    <span class="status dev">Experimental</span>
                     <div class="product-header">
                         <h3 style="color: #0f766e;">ARIA Heal</h3>
                         <span class="product-price">~$560</span>
                     </div>
                     <p class="product-description">
-                        Musculoskeletal diagnostic &amp; therapeutic platform. Combines ultrasound imaging, 4-channel EMG, PEMF therapy, NIR photobiomodulation, and sensor-guided rehab for rotator cuff injury diagnosis and repair.
+                        Experimental shoulder rehabilitation research platform. Combines ultrasound imaging, 4-channel EMG, PEMF therapy, NIR photobiomodulation, and sensor-guided rehab to study rotator cuff recovery.
                     </p>
                     <ul class="product-features">
                         <li>USB ultrasound with AI tear detection</li>
@@ -719,83 +783,15 @@
         </div>
     </section>
 
-    <!-- Videos -->
-    <section class="videos">
-        <div class="container">
-            <div class="section-header">
-                <h2>ARIA in Action</h2>
-                <p>See how ARIA's intervention system works in real-world scenarios.</p>
-            </div>
-            <div class="videos-grid">
-                <div class="video-card">
-                    <video controls playsinline>
-                        <source src="aria-guide-video.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-info">
-                        <h4>ARIA Guide: Freezing of Gait Intervention</h4>
-                        <p>Laser line cueing with rhythmic audio to restore gait initiation.</p>
-                    </div>
-                </div>
-                <div class="video-card">
-                    <video controls playsinline>
-                        <source src="aria-bloom-video.mp4" type="video/mp4">
-                    </video>
-                    <div class="video-info">
-                        <h4>ARIA Bloom: Medication Reminder</h4>
-                        <p>Gentle reminders and conversational companionship.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Quick Links -->
     <section class="quick-links">
         <div class="container">
-            <div class="section-header">
-                <h2>Explore</h2>
-            </div>
+            <div class="section-header"><h2>Go deeper</h2></div>
             <div class="links-grid">
-                <a href="therapeutics.html" class="link-card">
-                    <div class="icon">⚡</div>
-                    <h4>Therapeutics</h4>
-                    <p>Disease-modifying devices</p>
-                </a>
-                <a href="aria-heal.html" class="link-card">
-                    <div class="icon">🩻</div>
-                    <h4>ARIA Heal</h4>
-                    <p>Shoulder diagnosis & repair</p>
-                </a>
-                <a href="research-lab.html" class="link-card">
-                    <div class="icon">🔬</div>
-                    <h4>Research Lab</h4>
-                    <p>Cure & reversal research</p>
-                </a>
-                <a href="cancer-research.html" class="link-card">
-                    <div class="icon">🧬</div>
-                    <h4>Cancer Research</h4>
-                    <p>AI-driven cancer cure exploration</p>
-                </a>
-                <a href="research-paper.html" class="link-card">
-                    <div class="icon">📄</div>
-                    <h4>Research Paper</h4>
-                    <p>Scientific documentation</p>
-                </a>
-                <a href="hardware-bom.html" class="link-card">
-                    <div class="icon">🔧</div>
-                    <h4>Hardware BOM</h4>
-                    <p>Complete parts list</p>
-                </a>
-                <a href="connectivity.html" class="link-card">
-                    <div class="icon">🛰️</div>
-                    <h4>ARIA Sentinel</h4>
-                    <p>Satellite connectivity</p>
-                </a>
-                <a href="research-data.html" class="link-card">
-                    <div class="icon">📊</div>
-                    <h4>For Investors</h4>
-                    <p>Research & business case</p>
-                </a>
+                <a href="research-lab.html" class="link-card"><h3>Research Lab</h3><p>Parkinson's research we are tracking</p></a>
+                <a href="aria-heal.html" class="link-card"><h3>ARIA Heal</h3><p>Shoulder rehabilitation research</p></a>
+                <a href="connectivity.html" class="link-card"><h3>ARIA Sentinel</h3><p>Emergency connectivity concept</p></a>
+                <a href="research-data.html" class="link-card"><h3>For Partners</h3><p>Market data and business case</p></a>
             </div>
         </div>
     </section>
@@ -804,10 +800,10 @@
     <section class="cta-section">
         <div class="container">
             <h2>Join the Mission</h2>
-            <p>Build an ARIA for someone you love. Contribute to the research. Help us democratize assistive technology.</p>
+            <p>The next step is a working prototype. Builders, caregivers, clinicians and researchers can all help.</p>
             <div class="cta-group">
                 <a href="https://github.com/dbutler-a11y/aria-research" class="btn btn-primary">View on GitHub</a>
-                <a href="support.html" class="btn btn-secondary">Support the Project</a>
+                <a href="support.html" class="btn btn-secondary">Get Involved</a>
             </div>
         </div>
     </section>
@@ -829,7 +825,7 @@
                     <a href="https://github.com/dbutler-a11y/aria-research">GitHub</a>
                 </div>
                 <div class="footer-copy">
-                    MIT License © 2025 ARIA Project — "Made with care by humans and AI, for humans."
+                    MIT License © 2025–2026 ARIA Project — "Made with care by humans and AI, for humans."
                 </div>
             </div>
         </div>

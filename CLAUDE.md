@@ -12,6 +12,8 @@ Open-source research initiative for accessible AI-powered companion and therapeu
 - Static HTML/CSS site (no build step, no framework)
 - GitHub Pages deployment (auto from main branch)
 - Fonts: Source Serif 4, Inter, JetBrains Mono
+- Shared `site.css` loads after each page's inline styles (nav on phones, notices, status badges)
+- Copy rule: no treatment claims; label designs as concepts; every statistic needs a source that states it
 - Colors: navy #1a365d, blue #3182ce, orange #dd6b20
 
 ## Files
@@ -37,10 +39,10 @@ aria-bloom-video.mp4     # Medication reminder demo
 ### Companions (Parkinson's)
 | Model | Cost | Purpose |
 |-------|------|---------|
-| ARIA Bloom | ~$280 | Tabletop companion, medication reminders |
-| ARIA Guide | ~$380 | Walker-integrated gait cueing (laser + audio) |
-| ARIA Frame | ~$220 | Digital portrait companion, video calling |
-| ARIA Rover | ~$430 | Mobile autonomous companion robot |
+| ARIA Bloom | ~$260 | Tabletop companion, medication reminders |
+| ARIA Guide | ~$335 | Walker-integrated gait cueing (laser + audio) |
+| ARIA Frame | ~$230 | Digital portrait companion, video calling |
+| ARIA Rover | ~$360 | Mobile autonomous companion robot |
 
 ### Therapeutics (Parkinson's)
 | Model | Cost | Purpose |

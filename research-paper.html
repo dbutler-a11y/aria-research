@@ -388,6 +388,20 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="site.css">
+    <link rel="canonical" href="https://dbutler-a11y.github.io/aria-research/research-paper.html">
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+    <meta name="theme-color" content="#1a365d">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ARIA Project">
+    <meta property="og:title" content="ARIA: Open-Source Assistive Robotics for Parkinson's Disease | Research Paper">
+    <meta property="og:description" content="A comprehensive research paper on accessible AI-powered companion systems for individuals with Parkinson's disease.">
+    <meta property="og:url" content="https://dbutler-a11y.github.io/aria-research/research-paper.html">
+    <meta property="og:image" content="https://dbutler-a11y.github.io/aria-research/img/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ARIA: open-source AI companions for Parkinson's disease">
+    <meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
     <!-- Navigation -->
@@ -401,7 +415,6 @@
             <a href="#market">Market</a>
             <a href="#discussion">Discussion</a>
             <a href="#references">References</a>
-            <a href="cancer-research.html" style="color: var(--color-accent);">Cancer Research</a>
             <a href="hardware-bom.html" style="color: var(--color-accent);">Hardware BOM</a>
             <a href="support.html" style="color: var(--color-accent);">Support</a>
         </div>
@@ -432,7 +445,7 @@
         <section id="abstract" class="abstract">
             <h2 class="abstract-title">Abstract</h2>
             <p>
-                Parkinson's disease (PD) affects over 10 million individuals worldwide, with motor symptoms including tremor, bradykinesia, and freezing of gait (FoG) significantly impacting quality of life. While commercial assistive robotics exist, costs ranging from $3,000 to $70,000 create prohibitive barriers for most patients and caregivers. This paper presents ARIA (Adaptive Robotic Intelligence for Aging), an open-source framework for building accessible AI-powered companion systems for individuals with Parkinson's disease. We synthesize current research in soft robotics, socially assistive robots (SARs), and conversational AI to propose a family of six companion devices—spanning tabletop companions to walker-integrated mobility assistants—all buildable for under $500 using commodity hardware. Drawing on evidence that external visual and auditory cueing can reduce freezing of gait episodes by up to 68%, we detail the neuroscientific basis for our intervention mechanisms and present a democratized approach to assistive technology development. Our analysis of the $52 billion annual PD care market reveals significant opportunity for open-source disruption, with particular impact potential in underserved populations lacking access to specialized care.
+                Parkinson's disease (PD) affects over 10 million individuals worldwide, with motor symptoms including tremor, bradykinesia, and freezing of gait (FoG) significantly impacting quality of life. While commercial assistive robotics exist, costs ranging from $3,000 to $70,000 create prohibitive barriers for most patients and caregivers. This paper presents ARIA (Adaptive Robotic Intelligence for Aging), an open-source framework for building accessible AI-powered companion systems for individuals with Parkinson's disease. We synthesize current research in soft robotics, socially assistive robots (SARs), and conversational AI to propose a family of six companion devices—spanning tabletop companions to walker-integrated mobility assistants—all buildable for under $500 using commodity hardware. Drawing on evidence that external visual and auditory cueing can improve gait in Parkinson's disease, we detail the neuroscientific basis for our intervention mechanisms and present a democratized approach to assistive technology development. Our analysis of the $52 billion annual PD care market reveals significant opportunity for open-source disruption, with particular impact potential in underserved populations lacking access to specialized care.
             </p>
             <p class="keywords">
                 <strong>Keywords:</strong> Parkinson's disease, assistive robotics, open-source hardware, freezing of gait, socially assistive robots, conversational AI, accessibility, aging in place
@@ -512,19 +525,19 @@
             </p>
 
             <p>
-                <strong>Visual cueing</strong> typically involves projection of transverse lines on the floor that patients step over. The visual cortex processes these lines as obstacles, recruiting visuomotor pathways that bypass basal ganglia involvement. Studies report immediate effects in 72-94% of participants, with patients able to initiate and maintain walking by consciously targeting each successive line <a href="#ref9" class="citation">[9]</a>.
+                <strong>Visual cueing</strong> typically involves projection of transverse lines on the floor that patients step over. The visual cortex processes these lines as obstacles, recruiting visuomotor pathways that bypass basal ganglia involvement. A meta-analysis of 25 studies found that visual cueing significantly improved stride length <a href="#ref9" class="citation">[9]</a>.
             </p>
 
             <p>
-                <strong>Auditory cueing</strong> provides external rhythm through metronome clicks or rhythmic music. The auditory cortex directly connects to motor timing circuits, allowing external beats to substitute for the missing internal rhythm. A meta-analysis of 24 studies found rhythmic auditory stimulation reduced FoG frequency by 45-68% depending on intervention modality <a href="#ref10" class="citation">[10]</a>.
+                <strong>Auditory cueing</strong> provides external rhythm through metronome clicks or rhythmic music. The auditory cortex directly connects to motor timing circuits, allowing external beats to substitute for the missing internal rhythm. A systematic review of 50 studies involving 1,892 participants found that rhythmic auditory cueing had a positive effect on gait velocity and stride length <a href="#ref10" class="citation">[10]</a>.
             </p>
 
             <p>
-                Harvard SEAS researchers conducted a landmark six-month case study using a soft robotic exosuit with integrated cueing. Their participant, a 73-year-old male experiencing "more than 10 times a day" freezing episodes despite surgical and pharmacological interventions, achieved complete elimination of indoor freezing while using the device. Walking distance improved by 55%, and gait variability—a predictor of fall risk—decreased by 25% <a href="#ref4" class="citation">[4]</a>.
+                Harvard SEAS researchers conducted a landmark six-month case study using a soft robotic garment that assists hip movement. Their participant, a 73-year-old male experiencing "more than 10 times a day" freezing episodes despite surgical and pharmacological interventions, achieved complete elimination of indoor freezing while using the device. Walking distance improved by 55%, and gait variability—a predictor of fall risk—decreased by 25% <a href="#ref4" class="citation">[4]</a>.
             </p>
 
             <blockquote>
-                "The effect was instantaneous. The patient was able to walk and talk without freezing, a rarity without the device. It demonstrates the potential for wearable technology to meaningfully address freezing of gait." — Walsh et al., Harvard SEAS
+                "The effect was instantaneous. Without any special training, the patient was able to walk without any freezing indoors and with only occasional episodes outdoors." — Harvard SEAS news release, January 2024
             </blockquote>
 
             <h3>2.2 Socially Assistive Robots for Parkinson's Disease</h3>
@@ -617,7 +630,7 @@
             </p>
 
             <div class="figure">
-                <img src="aria-designs.png" alt="ARIA Product Family Design Concepts">
+                <img src="img/aria-designs.webp" loading="lazy" alt="ARIA Product Family Design Concepts">
                 <p class="figure-caption">
                     <strong>Figure 1.</strong> ARIA product family concept designs. Clockwise from top-left: Bloom (tabletop companion), Guide (walker-integrated mobility assistant), Orb (ambient presence device), Rover (mobile companion), Frame (digital portrait companion), Wrist+Base (wearable-base station hybrid).
                 </p>
@@ -902,7 +915,7 @@
             </p>
 
             <p>
-                ARIA presents an open-source alternative: a family of AI-powered companion devices buildable for under $500 using commodity hardware. Grounded in peer-reviewed research demonstrating up to 68% reduction in freezing episodes through visual and auditory cueing, ARIA translates laboratory findings into accessible implementations.
+                ARIA presents an open-source alternative: a family of AI-powered companion devices buildable for under $500 using commodity hardware. Grounded in peer-reviewed research on visual and auditory cueing, ARIA proposes accessible implementations that still need to be built and clinically tested.
             </p>
 
             <p>

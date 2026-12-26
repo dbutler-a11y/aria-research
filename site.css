@@ -1,0 +1,31 @@
+/* Shared layer: loaded after each page's own styles. */
+:focus-visible { outline: 3px solid #3182ce; outline-offset: 3px; border-radius: 4px; }
+.notice {
+    background: #fffaf0; border: 1px solid #f6c98a; border-radius: 10px;
+    padding: 1rem 1.25rem; max-width: 860px; margin: 0 auto;
+    font-size: 0.95rem; line-height: 1.6; color: #4a3414; text-align: left;
+}
+.notice strong { color: #7b341e; }
+.notice a { color: #2b6cb0; text-decoration: underline; }
+.status {
+    display: inline-block; font: 600 0.75rem/1 'Inter', sans-serif;
+    padding: 0.4rem 0.65rem; border-radius: 6px; margin-bottom: 0.75rem;
+    background: #ebf4ff; color: #2a4365;
+}
+.status.dev { background: #fef3c7; color: #78350f; }
+/* Phones previously had no menu at all: show the links as a scrollable row. */
+@media (max-width: 900px) {
+    nav > .container { flex-direction: column; align-items: stretch !important; gap: 0.5rem; }
+    nav .nav-links {
+        display: flex !important; gap: 1.25rem !important; overflow-x: auto;
+        white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+        margin: 0; padding: 0;
+    }
+    nav .nav-links::-webkit-scrollbar { display: none; }
+    nav .nav-links a { display: inline-block; padding: 0.6rem 0; }
+    nav:not(:has(> .container)) { flex-wrap: wrap; }
+    body { padding-top: 48px; }
+    html { scroll-padding-top: 120px; }
+    .bom-section { overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
